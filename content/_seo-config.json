@@ -1,0 +1,112 @@
+{
+  "site": {
+    "name": "Covalent Bonds",
+    "url": "https://www.covalentbonds.com",
+    "tagline": "Paint a Clearer Marketing Picture",
+    "defaultMetaTitle": "Data-Driven Life Sciences Marketing Agency | Covalent Bonds",
+    "defaultMetaDescription": "The only scientific marketing agency that turns data into measurable marketing programs for life science, biotech and scientific instrumentation companies."
+  },
+  "pages": {
+    "home": {
+      "metaTitle": "Data-Driven Life Sciences Marketing Agency | Covalent Bonds",
+      "metaDescription": "The only scientific marketing agency that turns data into measurable marketing programs for life science, biotech and scientific instrumentation companies.",
+      "canonical": "https://www.covalentbonds.com/"
+    },
+    "about": {
+      "metaTitle": "About Covalent Bonds | Scientific Marketing Experts",
+      "metaDescription": "Scientists, marketers and data specialists empowering life science companies to make marketing decisions based on facts, not assumptions. Learn about Covalent Bonds.",
+      "canonical": "https://www.covalentbonds.com/about"
+    },
+    "team": {
+      "metaTitle": "Life Science Marketing Experts | Covalent Bonds Team",
+      "metaDescription": "Meet the scientists, marketers and data specialists at Covalent Bonds. Our team turns marketing into a measurable science for life science companies. Learn more.",
+      "canonical": "https://www.covalentbonds.com/team"
+    },
+    "services": {
+      "metaTitle": "Life Science Marketing Services | Covalent Bonds",
+      "metaDescription": "Full-service data-driven marketing for life sciences: Strategy, MarComs, Intelligence, Measurement, Fractional CMO, AEO and HubSpot Implementation. View all services.",
+      "canonical": "https://www.covalentbonds.com/services"
+    },
+    "services-strategy": {
+      "metaTitle": "Life Science Marketing Strategy | Covalent Bonds",
+      "metaDescription": "Data-driven marcom strategy for life science and biotech companies. We build evidence-based marketing plans with measurable outcomes. Book a strategy session.",
+      "canonical": "https://www.covalentbonds.com/services/strategy"
+    },
+    "services-intelligence": {
+      "metaTitle": "Life Science Market Intelligence | Covalent Bonds",
+      "metaDescription": "Data-driven market intelligence for life science and biotech companies. Stop guessing. Start making marketing decisions based on evidence. Request a brief today.",
+      "canonical": "https://www.covalentbonds.com/services/intelligence"
+    },
+    "services-marcoms": {
+      "metaTitle": "Life Science Marketing Communications | Covalent Bonds",
+      "metaDescription": "Full-service marcom programs for life science and biotech companies. Data-driven content, campaigns, and communications built for scientific audiences. Get assessed today.",
+      "canonical": "https://www.covalentbonds.com/services/marcoms"
+    },
+    "services-measurement": {
+      "metaTitle": "Marketing Measurement for Life Sciences | Covalent Bonds",
+      "metaDescription": "Prove your marketing ROI with data. We build measurement frameworks for life science and biotech companies that connect marketing activity to pipeline and revenue.",
+      "canonical": "https://www.covalentbonds.com/services/measurement"
+    },
+    "services-fractional-cmo": {
+      "metaTitle": "Fractional CMO for Life Sciences & Biotech | Covalent Bonds",
+      "metaDescription": "Senior marketing leadership without the full-time cost. Expert fractional CMO services for life science and biotech companies. Book a discovery call today.",
+      "canonical": "https://www.covalentbonds.com/services/fractional-cmo"
+    },
+    "services-linkedin-demand-gen": {
+      "metaTitle": "LinkedIn Demand Generation for Life Sciences | Covalent Bonds",
+      "metaDescription": "Generate qualified pipeline from LinkedIn in scientific B2B markets. Our data-driven LinkedIn demand gen program targets technical buyers where they make decisions.",
+      "canonical": "https://www.covalentbonds.com/services/linkedin-demand-gen"
+    },
+    "services-hubspot": {
+      "metaTitle": "HubSpot Implementation for Life Sciences | Covalent Bonds",
+      "metaDescription": "HubSpot configured for the scientific B2B sales cycle. CRM, marketing automation, and pipeline reporting built for life science companies. Get your HubSpot audit.",
+      "canonical": "https://www.covalentbonds.com/services/hubspot"
+    },
+    "services-aeo-geo": {
+      "metaTitle": "AI Engine Optimization for Life Sciences | AEO & GEO",
+      "metaDescription": "Turn your scientific expertise into AI authority. Our CB Authority Engine ensures your content is cited by ChatGPT, Gemini, and Perplexity. Get your AEO audit.",
+      "canonical": "https://www.covalentbonds.com/services/aeo-geo"
+    },
+    "resources": {
+      "metaTitle": "Life Science Marketing Resources | The Science of Marketing",
+      "metaDescription": "Guides, podcast episodes, and free tools for life science marketing professionals. Subscribe to The Science of Marketing newsletter. Explore the resource hub.",
+      "canonical": "https://www.covalentbonds.com/resources"
+    },
+    "dictionary": {
+      "metaTitle": "Life Science Marketing Dictionary | Covalent Bonds",
+      "metaDescription": "Clear definitions of 20+ marketing terms for life science and scientific companies. Plain English, no jargon. Built for scientists who do marketing and marketers who do science.",
+      "canonical": "https://www.covalentbonds.com/dictionary"
+    },
+    "podcast": {
+      "metaTitle": "Life Science Marketing Podcast | Talk Life Science Marketing",
+      "metaDescription": "Real conversations with senior marketing leaders at Thermo Fisher, Waters, Malvern Panalytical and more. The podcast for data-driven life science marketers. Listen now.",
+      "canonical": "https://www.covalentbonds.com/podcast"
+    },
+    "contact": {
+      "metaTitle": "Contact Covalent Bonds | Life Science Marketing Agency",
+      "metaDescription": "Ready to build a data-driven marketing program for your life science company? Book a discovery call with the Covalent Bonds team. We respond within one business day.",
+      "canonical": "https://www.covalentbonds.com/contact"
+    },
+    "faq": {
+      "metaTitle": "Life Science Marketing FAQ | Covalent Bonds",
+      "metaDescription": "Answers to the most common questions about life science marketing, fractional CMO, AEO, HubSpot, and working with Covalent Bonds. Clear, direct answers — no fluff.",
+      "canonical": "https://www.covalentbonds.com/faq"
+    }
+  },
+  "globalSchema": {
+    "organizationFile": "/schema/organization.json",
+    "servicesFile": "/schema/services.json",
+    "faqFile": "/schema/faq.json"
+  },
+  "openGraph": {
+    "defaultImage": "https://www.covalentbonds.com/images/og-default.png",
+    "twitterCard": "summary_large_image",
+    "twitterSite": "@covalentbonds"
+  },
+  "technical": {
+    "sitemapUrl": "https://www.covalentbonds.com/sitemap.xml",
+    "robotsUrl": "https://www.covalentbonds.com/robots.txt",
+    "canonicalBase": "https://www.covalentbonds.com",
+    "hreflang": "en-US"
+  }
+}

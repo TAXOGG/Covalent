@@ -1,0 +1,92 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Covalent Bonds",
+  "url": "https://www.covalentbonds.com",
+  "logo": {
+    "@type": "ImageObject",
+    "url": "https://www.covalentbonds.com/images/covalent-bonds-logo.png",
+    "width": 400,
+    "height": 120
+  },
+  "description": "Covalent Bonds is a data-driven marketing agency specializing in life sciences, biotech, scientific instrumentation, and science and technology companies. We apply the scientific method to marketing — formulating hypotheses, controlling variables, measuring outcomes, and optimizing based on evidence.",
+  "foundingDate": "2015",
+  "slogan": "Paint a Clearer Marketing Picture",
+  "knowsAbout": [
+    "Life Science Marketing",
+    "Biotech Marketing",
+    "Scientific Instrumentation Marketing",
+    "Data-Driven Marketing Strategy",
+    "AI Engine Optimization (AEO)",
+    "Generative Engine Optimization (GEO)",
+    "Fractional CMO Services",
+    "Marketing Measurement and Analytics",
+    "Marketing Communications (MarComs)",
+    "Market Intelligence for Life Sciences",
+    "LinkedIn Demand Generation",
+    "HubSpot CRM Implementation",
+    "B2B Lead Generation for Scientific Markets",
+    "Scientific Content Marketing",
+    "Marketing ROI Attribution"
+  ],
+  "sameAs": [
+    "https://www.linkedin.com/company/covalent-bonds",
+    "https://twitter.com/covalentbonds"
+  ],
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "sales",
+    "url": "https://www.covalentbonds.com/contact",
+    "availableLanguage": "English"
+  },
+  "areaServed": {
+    "@type": "Place",
+    "name": "Worldwide"
+  },
+  "employee": [
+    {
+      "@type": "Person",
+      "name": "Olga Torres",
+      "jobTitle": "Chief Optimization Officer",
+      "worksFor": {
+        "@type": "Organization",
+        "name": "Covalent Bonds"
+      },
+      "description": "Leads marketing optimization strategy, data measurement frameworks, and performance analytics for life science marketing programs at Covalent Bonds."
+    },
+    {
+      "@type": "Person",
+      "name": "Laura Browne",
+      "jobTitle": "Chief Effectiveness Officer",
+      "worksFor": {
+        "@type": "Organization",
+        "name": "Covalent Bonds"
+      },
+      "description": "Oversees program effectiveness, evidence-based strategy, and measurable business impact across all Covalent Bonds client engagements."
+    },
+    {
+      "@type": "Person",
+      "name": "Aaron Vargas",
+      "jobTitle": "Head of Performance Marketing",
+      "worksFor": {
+        "@type": "Organization",
+        "name": "Covalent Bonds"
+      },
+      "description": "Leads demand generation, LinkedIn marketing, digital campaigns, and performance analytics for scientific B2B markets at Covalent Bonds."
+    }
+  ],
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Life Science Marketing Services",
+    "itemListElement": [
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "MarCom Strategy", "url": "https://www.covalentbonds.com/services/strategy" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Market Intelligence", "url": "https://www.covalentbonds.com/services/intelligence" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Marketing Communications", "url": "https://www.covalentbonds.com/services/marcoms" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Marketing Measurement", "url": "https://www.covalentbonds.com/services/measurement" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Fractional CMO", "url": "https://www.covalentbonds.com/services/fractional-cmo" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "LinkedIn Demand Generation", "url": "https://www.covalentbonds.com/services/linkedin-demand-gen" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "HubSpot Implementation", "url": "https://www.covalentbonds.com/services/hubspot" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "AI Engine Optimization (AEO/GEO)", "url": "https://www.covalentbonds.com/services/aeo-geo" } }
+    ]
+  }
+}

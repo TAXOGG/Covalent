@@ -1,0 +1,186 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "MarCom Strategy for Life Sciences",
+    "alternateName": "Life Science Marketing Strategy",
+    "description": "Data-driven marketing communications strategy for life science, biotech, and scientific instrumentation companies. Includes market analysis, buyer persona development, competitive positioning, channel mix strategy, and a measurable 12-month marketing roadmap.",
+    "provider": {
+      "@type": "Organization",
+      "name": "Covalent Bonds",
+      "url": "https://www.covalentbonds.com"
+    },
+    "areaServed": "Worldwide",
+    "audience": {
+      "@type": "Audience",
+      "audienceType": "Life Science Marketing Directors, Biotech CMOs, Scientific Company Marketing Managers"
+    },
+    "serviceType": "Marketing Strategy Consulting",
+    "url": "https://www.covalentbonds.com/services/strategy",
+    "offers": {
+      "@type": "Offer",
+      "url": "https://www.covalentbonds.com/contact"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Life Science Market Intelligence",
+    "alternateName": "Scientific Market Research and Intelligence",
+    "description": "Market intelligence service for life science and scientific instrumentation companies. Provides competitive landscape analysis, buyer behavior research, keyword and search intent analysis, market sizing, and trend identification to inform data-driven marketing decisions.",
+    "provider": {
+      "@type": "Organization",
+      "name": "Covalent Bonds",
+      "url": "https://www.covalentbonds.com"
+    },
+    "areaServed": "Worldwide",
+    "audience": {
+      "@type": "Audience",
+      "audienceType": "Life Science Marketing Professionals, Biotech Marketing Directors, Scientific B2B Marketers"
+    },
+    "serviceType": "Market Research and Intelligence",
+    "url": "https://www.covalentbonds.com/services/intelligence",
+    "offers": {
+      "@type": "Offer",
+      "url": "https://www.covalentbonds.com/contact"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Life Science Marketing Communications (MarComs)",
+    "alternateName": "Scientific Marketing Communications",
+    "description": "Full-service marketing communications programs for life science and biotech companies. Includes content marketing, thought leadership, campaign management, email marketing, press relations, digital advertising, and trade show support — all built for scientific audiences.",
+    "provider": {
+      "@type": "Organization",
+      "name": "Covalent Bonds",
+      "url": "https://www.covalentbonds.com"
+    },
+    "areaServed": "Worldwide",
+    "audience": {
+      "@type": "Audience",
+      "audienceType": "Life Science Marketing Teams, Biotech MarComs Managers, Scientific Instrumentation Marketing Professionals"
+    },
+    "serviceType": "Marketing Communications",
+    "url": "https://www.covalentbonds.com/services/marcoms",
+    "offers": {
+      "@type": "Offer",
+      "url": "https://www.covalentbonds.com/contact"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Marketing Measurement for Life Sciences",
+    "alternateName": "Life Science Marketing Analytics and ROI",
+    "description": "Marketing measurement and analytics service for life science and scientific B2B companies. Builds attribution models, pipeline influence tracking, MQL/SQL frameworks, campaign ROI analysis, and executive reporting dashboards that connect marketing activity to revenue.",
+    "provider": {
+      "@type": "Organization",
+      "name": "Covalent Bonds",
+      "url": "https://www.covalentbonds.com"
+    },
+    "areaServed": "Worldwide",
+    "audience": {
+      "@type": "Audience",
+      "audienceType": "Life Science Marketing Directors, Biotech CMOs, Scientific Company CEOs and CFOs"
+    },
+    "serviceType": "Marketing Analytics and Measurement",
+    "url": "https://www.covalentbonds.com/services/measurement",
+    "offers": {
+      "@type": "Offer",
+      "url": "https://www.covalentbonds.com/contact"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Fractional CMO for Life Sciences",
+    "alternateName": "Part-Time CMO for Biotech and Scientific Companies",
+    "description": "Senior marketing leadership on a fractional, retained basis for life science and scientific instrumentation companies. Provides strategic direction, team leadership, martech optimization, measurement frameworks, and board-level reporting without the cost of a full-time CMO hire.",
+    "provider": {
+      "@type": "Organization",
+      "name": "Covalent Bonds",
+      "url": "https://www.covalentbonds.com"
+    },
+    "areaServed": "Worldwide",
+    "audience": {
+      "@type": "Audience",
+      "audienceType": "Life Science Company CEOs, Biotech Founders, Scientific Instrumentation Business Leaders"
+    },
+    "serviceType": "Fractional Executive Marketing Leadership",
+    "url": "https://www.covalentbonds.com/services/fractional-cmo",
+    "offers": {
+      "@type": "Offer",
+      "url": "https://www.covalentbonds.com/contact"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "LinkedIn Demand Generation for Life Sciences",
+    "alternateName": "B2B Lead Generation on LinkedIn for Scientific Markets",
+    "description": "LinkedIn demand generation program for life science and scientific B2B companies. Combines organic authority-building, precision audience targeting, LinkedIn Ads management, lead nurturing, and HubSpot CRM integration to generate qualified pipeline from technical buyers.",
+    "provider": {
+      "@type": "Organization",
+      "name": "Covalent Bonds",
+      "url": "https://www.covalentbonds.com"
+    },
+    "areaServed": "Worldwide",
+    "audience": {
+      "@type": "Audience",
+      "audienceType": "Life Science Marketing Managers, Biotech Demand Generation Teams, Scientific Instrumentation Sales and Marketing Leaders"
+    },
+    "serviceType": "LinkedIn Marketing and Demand Generation",
+    "url": "https://www.covalentbonds.com/services/linkedin-demand-gen",
+    "offers": {
+      "@type": "Offer",
+      "url": "https://www.covalentbonds.com/contact"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "HubSpot Implementation for Life Sciences",
+    "alternateName": "HubSpot CRM Setup for Biotech and Scientific Companies",
+    "description": "HubSpot implementation and optimization service for life science and scientific B2B companies. Covers CRM architecture, pipeline configuration, lead scoring, marketing automation, email nurture sequences, reporting dashboards, and integration with existing marketing technology.",
+    "provider": {
+      "@type": "Organization",
+      "name": "Covalent Bonds",
+      "url": "https://www.covalentbonds.com"
+    },
+    "areaServed": "Worldwide",
+    "audience": {
+      "@type": "Audience",
+      "audienceType": "Life Science Marketing Operations Teams, Biotech Sales and Marketing Leaders, Scientific Company CRM Administrators"
+    },
+    "serviceType": "HubSpot CRM Implementation and Marketing Automation",
+    "url": "https://www.covalentbonds.com/services/hubspot",
+    "offers": {
+      "@type": "Offer",
+      "url": "https://www.covalentbonds.com/contact"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "AI Engine Optimization for Life Sciences (AEO/GEO)",
+    "alternateName": "Answer Engine Optimization and Generative Engine Optimization for Scientific Companies",
+    "description": "The CB Authority Engine: Covalent Bonds' proprietary AEO/GEO system that turns scientific expertise into AI-cited authority. Ensures life science and biotech content is discovered, extracted, and cited by ChatGPT, Gemini, Perplexity, and Google AI Overviews. Includes AEO audit, schema markup, expert-authored content, and first-party authority strategy.",
+    "provider": {
+      "@type": "Organization",
+      "name": "Covalent Bonds",
+      "url": "https://www.covalentbonds.com"
+    },
+    "areaServed": "Worldwide",
+    "audience": {
+      "@type": "Audience",
+      "audienceType": "Life Science Marketing Directors, Biotech Digital Marketing Managers, Scientific Company SEO and Content Teams"
+    },
+    "serviceType": "AI Engine Optimization, Answer Engine Optimization, Generative Engine Optimization",
+    "url": "https://www.covalentbonds.com/services/aeo-geo",
+    "offers": {
+      "@type": "Offer",
+      "url": "https://www.covalentbonds.com/contact"
+    }
+  }
+]

@@ -1,0 +1,174 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is life science marketing?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Life science marketing is the practice of promoting products and services to scientific buyers — scientists, lab directors, R&D managers, and procurement professionals — in sectors including biotech, pharmaceutical, analytical instrumentation, laboratory products, and related science and technology markets. It requires technical credibility, scientific accuracy, and strategies calibrated to long B2B sales cycles with multiple decision-makers."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is a data-driven marketing strategy for life sciences?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A data-driven marketing strategy for life sciences is a marketing plan built on evidence rather than assumption. It uses market intelligence, buyer behavior data, competitive analysis, and search intent research to define positioning, channel mix, messaging, and content investment. Every decision is tied to measurable KPIs, and programs are optimized continuously based on performance data."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is a fractional CMO?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A fractional CMO is a senior marketing executive who works with a company on a part-time, retained basis rather than as a full-time employee. They provide strategic marketing leadership — including planning, team direction, and performance measurement — at a fraction of the cost of a full-time C-suite hire. For life science companies, a fractional CMO brings specialized expertise in scientific B2B markets."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is a fractional CMO in biotech?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A fractional CMO in biotech is a senior marketing leader who serves a biotechnology company on a part-time or retained basis, providing strategic direction, team oversight, martech optimization, and board-level reporting without the overhead of a permanent executive hire. Fractional CMOs for biotech typically have specific experience with scientific buyer journeys, technical content, and the regulatory and competitive dynamics of life science markets."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is AI Engine Optimization (AEO)?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "AI Engine Optimization (AEO) is the practice of structuring digital content so that AI-powered answer engines — including ChatGPT, Google AI Overviews, Perplexity, and Gemini — extract and cite it in response to user queries. Unlike traditional SEO, which targets search engine rankings, AEO targets direct citation by AI systems. For life science companies, AEO ensures scientific expertise is visible in the AI tools scientists and buyers use to research products."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is Generative Engine Optimization (GEO)?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Generative Engine Optimization (GEO) is the practice of optimizing content and digital authority for visibility in the outputs of generative AI systems, including large language model-based search tools. GEO involves structured data, authoritative content, and first-party expertise signals that help AI systems identify and cite your organization as a credible source. In life sciences, GEO is how scientific companies become referenced in AI-generated responses."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the difference between SEO and AEO?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "SEO (Search Engine Optimization) optimizes content for traditional search engine rankings — driving clicks to your website. AEO (Answer Engine Optimization) optimizes content to be directly cited or extracted by AI-powered answer engines, where the answer appears without a click. SEO focuses on ranking position; AEO focuses on citation authority. As AI search grows, AEO addresses the increasing number of queries resolved without a website visit."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do AI engines decide what content to cite?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "AI engines prioritize content that is structured, specific, authoritative, and directly answers the query. Key signals include: schema markup that explicitly defines content type and meaning, expert-authored content with clear authorship signals, factual accuracy and internal consistency, structured formats (definitions, step-by-step processes, direct Q&A), and the overall authority of the domain. Schema markup and structured data are the most controllable AEO ranking factors."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do you measure marketing ROI in life sciences?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Marketing ROI in life sciences is measured by tracking revenue attributed to marketing-influenced opportunities against total marketing investment. This requires a configured attribution model (multi-touch for long sales cycles), CRM integration connecting marketing touchpoints to deal records, and agreed-upon definitions for marketing-influenced revenue. The resulting metric — pipeline generated and revenue influenced per marketing dollar invested — is the number that connects marketing to business outcomes."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do you generate leads in the life sciences market?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Generating leads in life sciences requires a combination of content that addresses specific scientific questions, distribution through channels where scientific buyers are active (LinkedIn, trade publications, scientific conferences, organic search), and nurture programs that maintain engagement across long evaluation cycles. Data-driven lead generation in life sciences starts with defining what a qualified lead looks like for your specific product and market, then building programs backward from that definition."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is marketing measurement for life sciences?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Marketing measurement for life sciences is the systematic tracking, attribution, and reporting of marketing's commercial impact — connecting marketing activities to pipeline generated and revenue influenced. It includes attribution modeling calibrated to long sales cycles, MQL and SQL tracking, campaign ROI analysis, and executive dashboards. Proper measurement requires an integrated CRM and defined attribution rules that reflect how scientific buyers actually make purchasing decisions."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is LinkedIn demand generation for life sciences?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "LinkedIn demand generation for life sciences is the use of LinkedIn's organic content and paid advertising capabilities to generate qualified pipeline from scientific and technical buyers. It combines company page authority-building, precision audience targeting by job title and company type, sponsored content campaigns, lead gen forms, and CRM-integrated follow-up sequences. LinkedIn is the primary professional network where life science purchasing decisions are researched and influenced."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How does HubSpot work for life science companies?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "HubSpot works for life science companies when it is configured to match the specific dynamics of scientific B2B sales: long evaluation cycles (6–18 months), multi-stakeholder deals (scientist, lab manager, procurement), lead scoring calibrated to technical buyer behavior, and multi-touch attribution across extended journeys. Out-of-the-box HubSpot is built for shorter sales cycles. A properly configured HubSpot implementation — with scientific buyer journey logic built in — becomes the measurement and automation foundation for the entire marketing program."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is life science market intelligence?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Life science market intelligence is the systematic collection and analysis of market data that informs marketing strategy for scientific companies. It includes competitive landscape analysis, buyer behavior research, search intent mapping, market segmentation data, and trend identification. It replaces marketing assumptions with evidence — enabling data-driven decisions about positioning, channel investment, messaging, and content strategy."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is marketing communications (MarComs) for life sciences?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Marketing communications (MarComs) for life sciences is the full program of content, campaigns, and communications that connects scientific products and services to their buyers. It includes thought leadership content, application notes, email campaigns, digital advertising, press relations, and trade show support — all requiring both scientific accuracy and commercial effectiveness. Life science MarComs must satisfy technically sophisticated buyers while generating measurable pipeline."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What makes Covalent Bonds different from other marketing agencies?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Covalent Bonds combines three specialist capabilities that most agencies lack individually: scientific domain expertise (credibility with technical buyers), marketing execution (strategy through to measurable programs), and data analytics (measurement frameworks that connect activity to revenue). The agency applies the scientific method to marketing — every program is built on a testable hypothesis with defined variables, measurable KPIs, and a continuous optimization loop."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "When should a life science company hire a fractional CMO?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A life science company should hire a fractional CMO when it needs strategic marketing leadership but cannot justify a full-time CMO salary. Common triggers: post-investment growth requiring measurable marketing ROI, a leadership transition while searching for a permanent Head of Marketing, reactive marketing without strategic direction, or the need for board-level marketing representation. A fractional CMO provides senior expertise at a fraction of the full-time cost."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How long does a life science marketing program take to show results?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Timeline depends on the service. LinkedIn demand generation produces MQLs within 30–60 days of launch. Strategy and intelligence engagements deliver actionable documents within 4–6 weeks. HubSpot implementation produces functioning infrastructure within 4–8 weeks. Organic content and AEO/GEO programs build authority over 3–6 months. Marketing ROI attribution becomes meaningful after a full sales cycle — typically 6–12 months in scientific B2B markets."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is schema markup and why does it matter for life science companies?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Schema markup is structured data embedded in a webpage's code that tells search engines and AI systems exactly what the content means — not just what it says. For life science companies, schema markup is the technical foundation of AEO/GEO: it enables AI engines to extract specific facts, definitions, and answers from scientific content with high confidence. Companies without schema markup are systematically less likely to be cited in AI-generated search responses."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do you optimize scientific content for AI search?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Optimizing scientific content for AI search requires: structured data (schema markup) that explicitly defines content type and meaning; expert-authored content with clear authorship and authority signals; direct, self-contained answers to specific questions buyers ask; factually accurate and internally consistent information; and a first-party authority strategy that establishes your organization as a credible source in your scientific category. The CB Authority Engine from Covalent Bonds integrates all five elements."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the scientific method applied to marketing?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Applying the scientific method to marketing means treating every marketing program as a structured experiment: (1) Formulate the hypothesis — what marketing approach will generate the desired outcome? (2) Control the variables — establish baselines and isolate test conditions. (3) Design the strategy — build the program to test the hypothesis. (4) Measure the actions — track leading and lagging indicators against baselines. (5) Optimize the results — adjust based on what data reveals. This produces programs that improve predictably."
+      }
+    }
+  ]
+}

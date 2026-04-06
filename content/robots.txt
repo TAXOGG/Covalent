@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /drafts
+
+Sitemap: https://www.covalentbonds.com/sitemap.xml
